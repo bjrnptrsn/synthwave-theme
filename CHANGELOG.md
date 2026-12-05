@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.4.2 - 2026-12-05
+
+- Add `hacs.json`: the Home Assistant Marketplace (successor of HACS since HA 2026.11) only adds and installs repositories that have one
+- No theme changes
+
 ## 0.4.1 - 2026-10-20
 
 - Sync with upstream bbbenji/synthwave-hass 0.4.0

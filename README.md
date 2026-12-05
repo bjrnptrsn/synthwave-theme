@@ -1,6 +1,6 @@
 # Synthwave Theme
 
-[![Version](https://img.shields.io/badge/version-0.4.1-green.svg?style=flat-square&labelColor=2a2139&color=f92aad)](#)
+[![Version](https://img.shields.io/badge/version-0.4.2-green.svg?style=flat-square&labelColor=2a2139&color=f92aad)](#)
 [![Maintained](https://img.shields.io/maintenance/yes/2026.svg?style=flat-square&labelColor=2a2139&color=f92aad)](#)
 [![PRs Accepted](https://img.shields.io/badge/accepting%20PR's-yes-x?style=flat-square&labelColor=2a2139&color=f92aad)](#)
 
@@ -16,12 +16,13 @@ Fork of [bbbenji/synthwave-hass](https://github.com/bbbenji/synthwave-hass), upd
 
 ## Installation
 
-### HACS (recommended)
+### Marketplace / HACS (recommended)
 
-1. Add this repository as a custom repository in HACS:
+1. Add this repository as a custom repository in the Home Assistant
+   Marketplace (HA 2026.11+) or in HACS:
    - **URL:** `https://github.com/bjrnptrsn/synthwave-theme`
    - **Category:** Theme
-2. Install "Synthwave Theme" via HACS.
+2. Install "Synthwave Theme".
 3. Restart Home Assistant.
 
 ### Manual
